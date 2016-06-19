@@ -3,7 +3,7 @@
 ## Packages
 Clone this repository in your catkin workspace.
 
-You will also need [ait_ros_messages](https://github.com/ethz-ait/ait_ros_messages) to republish the images and visualize them.
+You will also need to clone [ait_ros_messages](https://github.com/ethz-ait/ait_ros_messages) to republish the images and visualize them.
 
 ## MAVLink Submodule
 
