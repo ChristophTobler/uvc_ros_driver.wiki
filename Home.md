@@ -1,1 +1,10 @@
-Welcome to the uvc_ros_driver wiki!
+# Titel
+
+## Introduction
+
+## Authors
+* Dominik Honegger ([email](dominik.honegger@inf.ethz.ch))
+* Christoph Tobler ([email](toblech@ethz.ch))
+
+
+## License (BSD)
