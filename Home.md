@@ -1,10 +1,8 @@
-# Titel
-
 ## Introduction
+uvc ros driver is a ROS package that publishes video streams from USB video devices. It is made for devices that send multiple grayscale images as well as IMU data encoded in a color image stream.
 
 ## Authors
 * Dominik Honegger ([email](dominik.honegger@inf.ethz.ch))
+* Lorenz Meier ([email](lorenz.meier@inf.ethz.ch))
+* Nicolas de Palézieux ([email](depnicol@ethz.ch))
 * Christoph Tobler ([email](toblech@ethz.ch))
-
-
-## License (BSD)
