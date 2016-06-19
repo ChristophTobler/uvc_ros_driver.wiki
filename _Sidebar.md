@@ -1,3 +1,3 @@
 [Home](home)<br>
-[Installation](installtion)<br>
+[Installation](Installation)<br>
 [Calibration](calibration)<br>
