@@ -1,6 +1,4 @@
-![uvc_rig](https://github.com/PX4/uvc_ros_driver/wiki/images/omni_rig.png)
-
-![image](images/omni_rig.png)
+![rig](https://github.com/ChristophTobler/uvc_ros_driver/wiki/images/omni_rig.png)
 
 ## Introduction
 uvc ros driver is a ROS package that publishes video streams from USB video devices. It is made for devices that send multiple grayscale images as well as IMU data encoded in a color image stream.
